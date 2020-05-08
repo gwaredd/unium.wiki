@@ -1,5 +1,3 @@
-# FAQ
-
 ### Unium does not work when do a build?
 
 Unium is disabled by default for release. You need to ensure you have the `development build` flag set. Alternatively you can enable it in your build defines if you need to turn it on for release builds.
